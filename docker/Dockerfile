@@ -2,7 +2,7 @@
 
 # Composer itself, taken from the official Composer image. The version is
 # pinned, and no code is fetched and run at build time.
-FROM composer:2.11.2 AS composer-bin
+FROM composer:2.11.3 AS composer-bin
 
 # Composer stage — no Node toolchain; spora-ai/installer routes the
 # prebuilt frontend into public/spora/.

@@ -50,7 +50,7 @@ RUN composer install --no-dev --optimize-autoloader --no-interaction \
 # are built against; it does not mean the tag is current. Every release
 # since 1.13.5 carries the fix for the advisory that let `php_server` run
 # an uploaded file as PHP.
-FROM dunglas/frankenphp:1.14.2-php8.5.14-bookworm
+FROM dunglas/frankenphp:1.14.3-php8.5.14-bookworm
 
 WORKDIR /app
 

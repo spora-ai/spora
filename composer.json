@@ -6,8 +6,8 @@
     "require": {
         "php": "^8.4.1",
         "spora-ai/installer": "^1.5",
-        "spora-ai/spora-core": "^0.39.0",
-        "spora-ai/spora-frontend": "^0.30.0"
+        "spora-ai/spora-core": "^0.42.0",
+        "spora-ai/spora-frontend": "^0.31.0"
     },
     "require-dev": {
         "phpstan/phpstan": "^2.1",
